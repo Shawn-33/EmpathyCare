@@ -53,7 +53,7 @@ function Footer() {
             <h3 className="text-white text-lg font-semibold mb-4">Contact Us</h3>
             <ul className="space-y-2 text-sm">
               <li>Empathy Care Company Ltd</li>
-              <li><a href="tel:07920044621" className="text-gray-400 hover:text-white">Phone: 07920044621</a></li>
+              <li><a href="tel:07494272081" className="text-gray-400 hover:text-white">Phone: 07494272081</a></li>
               <li><a href="tel:02088048773" className="text-gray-400 hover:text-white">Mobile: 02088048773</a></li>
               <li><a href="mailto:empathycarecompanyltd@gmail.com" className="text-gray-400 hover:text-white">Email: empathycarecompanyltd@gmail.com</a></li>
               <li>Address: 348 Green Street EN3 7SB, Enfield, UK</li>

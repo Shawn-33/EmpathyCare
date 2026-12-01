@@ -320,8 +320,8 @@ const ContactPage = () => {
                 02088048773
               </a>
               <span className="font-semibold text-gray-800">Mobile:</span>
-              <a href="tel:079200444621" className="text-blue-600 font-bold text-lg hover:underline">
-                079200444621
+              <a href="tel:07494272081" className="text-blue-600 font-bold text-lg hover:underline">
+                07494272081
               </a>
             </div>
           </div>
