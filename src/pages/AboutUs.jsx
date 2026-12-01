@@ -4,25 +4,17 @@ import { FaEnvelope, FaPhone, FaUserCircle } from "react-icons/fa";
 import abul from "../assets/abul.jpg";
 import munna from "../assets/munna.jpg";
 import raju from "../assets/raju.jpg";
+import rewd from "../assets/rewd.jpeg";
 
 const teamMembers = [
-  {
-    name: "MD Monirul Islam Bhuiyan",
-    title: "CQC Registered Care Manager",
-    description:
-      "Many years of experience in care industry and CQC qualified registered care manager. Responsible for overseeing the day-to-day management and quality of care provided in Empathy Care Company Ltd. Leading the team with experience and expertise.",
-    img: munna,
-    email: "",
-    phone: "",
-  },
   {
     name: "Raju Rahman",
     title: "CEO",
     description:
       "Many years of experience in the healthcare sector. Responsible for making major corporate decisions, managing overall operations, and driving the organization's strategic direction.",
     img: raju,
-    email: "",
-    phone: "",
+    email: "Raju.Rahman@empathycarecompanyltd.co.uk",
+    phone: "+44 7958 561265",
   },
   {
     name: "Abdul Hannan",
@@ -30,18 +22,19 @@ const teamMembers = [
     description:
       "Experienced Chief Information Officer with over 12 years experience in directing operations, leading staff, and information technology (IT) strategy and infrastructure. Highly organised, results-driven and passionate about exceeding goals.",
     img: abul,
-    email: "",
-    phone: "",
+    email: "Abdul.Hannan@empathycarecompanyltd.co.uk",
+    phone: "07956 298046",
   },
   {
-    name: "MD Monirul Islam Bhuiyan",
-    title: "Managing Director",
+    name: "Redwan Hossain",
+    title: "Registered Manager",
     description:
-      "Responsible for the day-to-day operations, strategic direction, and overall success of the company. Responsible for managing and motivating the company's employees, including hiring, training, and performance management.",
-    img: munna,
-    email: "",
-    phone: "",
+      "Oversee the company’s daily operations and overall performance.Manage, support and develop employees.Ensure compliance with CQC standards and regulations.Maintain high-quality, safe and person-centred care.Lead service development and continuous improvement.",
+    img: rewd,
+    email: "redwanhossain112@gmail.com",
+    phone: "07494272081",
   },
+  
 ];
 
 const cardVariants = {
